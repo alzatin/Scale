@@ -2,15 +2,17 @@
 
 # Scale
 
-![](/project.svg)
+![](/project.png)
+
+## Inputs
+
+- **Geometry** (geometry)
+- **Scale Factor** (number)
 
 
 
- Readme text here 
 
-![readme](/readmeid-34.svg)
-
-
+ Readme text here
 
 
 
